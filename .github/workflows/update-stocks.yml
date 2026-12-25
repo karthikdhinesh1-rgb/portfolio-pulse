@@ -2,8 +2,10 @@ name: Update Stock Data
 
 on:
   schedule:
-    # Runs every Saturday at 03:30 UTC (9:00 AM IST)
-    - cron: '30 3 * * 6'
+    # Runs Monday–Friday at 10:30 UTC (4:00 PM IST, after India close)
+    # and 22:30 UTC (4:00 AM IST, after US market close)
+    - cron: '30 10 * * 1-5'
+    - cron: '30 22 * * 1-5'
   workflow_dispatch: # Enables the manual "Run workflow" button
 
 permissions:
