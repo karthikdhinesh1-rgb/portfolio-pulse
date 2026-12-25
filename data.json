@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 08:56 UTC",
+  "updatedAt": "2026-12-25 09:19 UTC",
   "holdings": [
     {
       "ticker": "TMPV",
@@ -448,8 +448,8 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/indian-bank-stocks-show-widest-023153299.html"
         },
         {
-          "title": "Four Indian private lenders eye dollar debt before RBI swap window deadline, bankers say",
-          "url": "https://sg.finance.yahoo.com/news/four-indian-private-lenders-eye-131134816.html"
+          "title": "IDFC First Bank Ltd (BOM:539437) Q1 2027 Earnings Call Highlights: Record Profit and Robust ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/idfc-first-bank-ltd-bom-010027517.html"
         }
       ]
     },
@@ -574,29 +574,29 @@
       "category": "etf",
       "sector": "Banking ETF",
       "currency": "₹",
-      "price": NaN,
-      "changePct": NaN,
-      "changeAbs": NaN,
+      "price": 651.33,
+      "changePct": 0.2,
+      "changeAbs": 1.29,
       "history": [
+        665.15,
         654.95,
         657.52,
         650.04,
-        651.33,
-        NaN
+        651.33
       ],
       "dates": [
+        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 22",
-        "Dec 23",
-        "Dec 24"
+        "Dec 23"
       ],
       "source": "Yahoo Finance (BANKBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹nan",
+          "title": "Latest close: ₹651.33",
           "url": null
         }
       ]
@@ -608,29 +608,29 @@
       "category": "etf",
       "sector": "Broad Market ETF",
       "currency": "₹",
-      "price": NaN,
-      "changePct": NaN,
-      "changeAbs": NaN,
+      "price": 290.38,
+      "changePct": -0.02,
+      "changeAbs": -0.07,
       "history": [
+        295.81,
         293.26,
         292.62,
         290.45,
-        290.38,
-        NaN
+        290.38
       ],
       "dates": [
+        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 22",
-        "Dec 23",
-        "Dec 24"
+        "Dec 23"
       ],
       "source": "Yahoo Finance (NIFTYBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹nan",
+          "title": "Latest close: ₹290.38",
           "url": null
         }
       ]
@@ -642,29 +642,29 @@
       "category": "etf",
       "sector": "IT Sector ETF",
       "currency": "₹",
-      "price": NaN,
-      "changePct": NaN,
-      "changeAbs": NaN,
+      "price": 35.94,
+      "changePct": -0.96,
+      "changeAbs": -0.35,
       "history": [
+        37.92,
         36.65,
         36.07,
         36.29,
-        35.94,
-        NaN
+        35.94
       ],
       "dates": [
+        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 22",
-        "Dec 23",
-        "Dec 24"
+        "Dec 23"
       ],
       "source": "Yahoo Finance (ITBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹nan",
+          "title": "Latest close: ₹35.94",
           "url": null
         }
       ]
@@ -676,29 +676,29 @@
       "category": "etf",
       "sector": "Gold Commodity ETF",
       "currency": "₹",
-      "price": NaN,
-      "changePct": NaN,
-      "changeAbs": NaN,
+      "price": 101.66,
+      "changePct": 0.39,
+      "changeAbs": 0.39,
       "history": [
+        103.38,
         102.36,
         103.04,
         101.27,
-        101.66,
-        NaN
+        101.66
       ],
       "dates": [
+        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 22",
-        "Dec 23",
-        "Dec 24"
+        "Dec 23"
       ],
       "source": "Yahoo Finance (GOLDBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹nan",
+          "title": "Latest close: ₹101.66",
           "url": null
         }
       ]
@@ -744,29 +744,29 @@
       "category": "etf",
       "sector": "Metals ETF",
       "currency": "₹",
-      "price": NaN,
-      "changePct": NaN,
-      "changeAbs": NaN,
+      "price": 11.52,
+      "changePct": -0.17,
+      "changeAbs": -0.02,
       "history": [
+        11.8,
         11.76,
         11.74,
         11.54,
-        11.52,
-        NaN
+        11.52
       ],
       "dates": [
+        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 22",
-        "Dec 23",
-        "Dec 24"
+        "Dec 23"
       ],
       "source": "Yahoo Finance (METAL.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹nan",
+          "title": "Latest close: ₹11.52",
           "url": null
         }
       ]
