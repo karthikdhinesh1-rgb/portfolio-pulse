@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 09:19 UTC",
+  "updatedAt": "2026-12-25 17:19 UTC",
   "holdings": [
     {
       "ticker": "TMPV",
@@ -254,12 +254,12 @@
       "shares": null,
       "headlines": [
         {
-          "title": "3 Indian IT Stocks Holding Up Better Against New US Tariffs",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-stocks-holding-better-200941746.html"
+          "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/"
         },
         {
-          "title": "Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack",
-          "url": "https://finance.yahoo.com/technology/ai/articles/indian-stocks-gaining-attention-ai-020656534.html"
+          "title": "3 Indian IT Stocks Holding Up Better Against New US Tariffs",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-stocks-holding-better-200941746.html"
         }
       ]
     },
@@ -448,8 +448,8 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/indian-bank-stocks-show-widest-023153299.html"
         },
         {
-          "title": "IDFC First Bank Ltd (BOM:539437) Q1 2027 Earnings Call Highlights: Record Profit and Robust ...",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/idfc-first-bank-ltd-bom-010027517.html"
+          "title": "Four Indian private lenders eye dollar debt before RBI swap window deadline, bankers say",
+          "url": "https://sg.finance.yahoo.com/news/four-indian-private-lenders-eye-131134816.html"
         }
       ]
     },
@@ -574,29 +574,29 @@
       "category": "etf",
       "sector": "Banking ETF",
       "currency": "₹",
-      "price": 651.33,
-      "changePct": 0.2,
-      "changeAbs": 1.29,
+      "price": 651.82,
+      "changePct": 0.08,
+      "changeAbs": 0.49,
       "history": [
-        665.15,
         654.95,
         657.52,
         650.04,
-        651.33
+        651.33,
+        651.82
       ],
       "dates": [
-        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 22",
-        "Dec 23"
+        "Dec 23",
+        "Dec 24"
       ],
       "source": "Yahoo Finance (BANKBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹651.33",
+          "title": "Latest close: ₹651.82",
           "url": null
         }
       ]
@@ -608,29 +608,29 @@
       "category": "etf",
       "sector": "Broad Market ETF",
       "currency": "₹",
-      "price": 290.38,
-      "changePct": -0.02,
-      "changeAbs": -0.07,
+      "price": 288.53,
+      "changePct": -0.64,
+      "changeAbs": -1.85,
       "history": [
-        295.81,
         293.26,
         292.62,
         290.45,
-        290.38
+        290.38,
+        288.53
       ],
       "dates": [
-        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 22",
-        "Dec 23"
+        "Dec 23",
+        "Dec 24"
       ],
       "source": "Yahoo Finance (NIFTYBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹290.38",
+          "title": "Latest close: ₹288.53",
           "url": null
         }
       ]
@@ -642,29 +642,29 @@
       "category": "etf",
       "sector": "IT Sector ETF",
       "currency": "₹",
-      "price": 35.94,
-      "changePct": -0.96,
-      "changeAbs": -0.35,
+      "price": 35.15,
+      "changePct": -2.2,
+      "changeAbs": -0.79,
       "history": [
-        37.92,
         36.65,
         36.07,
         36.29,
-        35.94
+        35.94,
+        35.15
       ],
       "dates": [
-        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 22",
-        "Dec 23"
+        "Dec 23",
+        "Dec 24"
       ],
       "source": "Yahoo Finance (ITBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹35.94",
+          "title": "Latest close: ₹35.15",
           "url": null
         }
       ]
@@ -676,29 +676,29 @@
       "category": "etf",
       "sector": "Gold Commodity ETF",
       "currency": "₹",
-      "price": 101.66,
-      "changePct": 0.39,
-      "changeAbs": 0.39,
+      "price": 102.81,
+      "changePct": 1.13,
+      "changeAbs": 1.15,
       "history": [
-        103.38,
         102.36,
         103.04,
         101.27,
-        101.66
+        101.66,
+        102.81
       ],
       "dates": [
-        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 22",
-        "Dec 23"
+        "Dec 23",
+        "Dec 24"
       ],
       "source": "Yahoo Finance (GOLDBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹101.66",
+          "title": "Latest close: ₹102.81",
           "url": null
         }
       ]
@@ -744,29 +744,29 @@
       "category": "etf",
       "sector": "Metals ETF",
       "currency": "₹",
-      "price": 11.52,
-      "changePct": -0.17,
-      "changeAbs": -0.02,
+      "price": 11.54,
+      "changePct": 0.17,
+      "changeAbs": 0.02,
       "history": [
-        11.8,
         11.76,
         11.74,
         11.54,
-        11.52
+        11.52,
+        11.54
       ],
       "dates": [
-        "Dec 15",
         "Dec 16",
         "Dec 17",
         "Dec 22",
-        "Dec 23"
+        "Dec 23",
+        "Dec 24"
       ],
       "source": "Yahoo Finance (METAL.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹11.52",
+          "title": "Latest close: ₹11.54",
           "url": null
         }
       ]
@@ -800,12 +800,12 @@
       "shares": null,
       "headlines": [
         {
-          "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
-          "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html"
+          "title": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
+          "url": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/"
         },
         {
-          "title": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
-          "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24"
+          "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+          "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217"
         }
       ]
     },
