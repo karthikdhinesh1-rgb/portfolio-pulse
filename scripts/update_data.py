@@ -1,8 +1,8 @@
 import json
+import math
 from datetime import datetime, timezone
 import yfinance as yf
 
-# Map your dashboard tickers to Yahoo Finance symbols
 TICKERS = [
     {"ticker": "TMPV", "yf": "TMPV.NS", "exchange": "NSE", "name": "Tata Motors Passenger Vehicles", "category": "india_stock", "sector": "Auto (PV)", "currency": "₹"},
     {"ticker": "TMCV", "yf": "TMCV.NS", "exchange": "NSE", "name": "Tata Motors Commercial Vehicles", "category": "india_stock", "sector": "Auto (CV)", "currency": "₹"},
@@ -36,19 +36,29 @@ holdings = []
 for item in TICKERS:
     try:
         t = yf.Ticker(item["yf"])
-        hist = t.history(period="10d")
-        if hist.empty or len(hist) < 2:
-            print(f"Skipping {item['ticker']}: insufficient data")
+        hist = t.history(period="15d")
+        if hist.empty or "Close" not in hist:
+            print(f"Skipping {item['ticker']}: no data")
             continue
 
-        closes = [round(float(x), 2) for x in hist["Close"].tail(5).tolist()]
-        dates = [d.strftime("%b %d") for d in hist.tail(5).index]
+        # Drop any blank/NaN rows (fixes Indian ETF NaN errors)
+        close_series = hist["Close"].dropna()
+        if len(close_series) < 2:
+            print(f"Skipping {item['ticker']}: insufficient valid closes")
+            continue
+
+        last_5 = close_series.tail(5)
+        closes = [round(float(x), 2) for x in last_5.tolist()]
+        dates = [d.strftime("%b %d") for d in last_5.index]
         price = closes[-1]
         prev_close = closes[-2]
+        if any(math.isnan(v) or math.isinf(v) for v in closes) or prev_close == 0:
+            print(f"Skipping {item['ticker']}: invalid numeric value")
+            continue
+
         change_abs = round(price - prev_close, 2)
         change_pct = round(((price - prev_close) / prev_close) * 100, 2)
 
-        # Grab up to 2 recent headlines (when available)
         headlines = []
         for n in (t.news or [])[:2]:
             content = n.get("content", {})
@@ -83,6 +93,6 @@ payload = {
 }
 
 with open("data.json", "w", encoding="utf-8") as f:
-    json.dump(payload, f, indent=2, ensure_ascii=False)
+    json.dump(payload, f, indent=2, ensure_ascii=False, allow_nan=False)
 
-print(f"Wrote data.json with {len(holdings)} holdings")
+print(f"Wrote valid data.json with {len(holdings)} holdings")
