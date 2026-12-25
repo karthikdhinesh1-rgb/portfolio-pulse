@@ -1,0 +1,927 @@
+{
+  "updatedAt": "2026-12-25 08:56 UTC",
+  "holdings": [
+    {
+      "ticker": "TMPV",
+      "exchange": "NSE",
+      "name": "Tata Motors Passenger Vehicles",
+      "category": "india_stock",
+      "sector": "Auto (PV)",
+      "currency": "₹",
+      "price": 249.75,
+      "changePct": -1.28,
+      "changeAbs": -3.25,
+      "history": [
+        257.1,
+        251.15,
+        250.65,
+        253.0,
+        249.75
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (TMPV.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Tata Motors to invest Rs40bn in new Sanand vehicle plant",
+          "url": "https://www.just-auto.com/news/tata-motors-sanand-plant-investment/"
+        },
+        {
+          "title": "Tata Motors Passenger Vehicles records Q2 loss on exceptional charges",
+          "url": "https://www.just-auto.com/news/tata-motors-passenger-vehicles-records-q2-loss/"
+        }
+      ]
+    },
+    {
+      "ticker": "TMCV",
+      "exchange": "NSE",
+      "name": "Tata Motors Commercial Vehicles",
+      "category": "india_stock",
+      "sector": "Auto (CV)",
+      "currency": "₹",
+      "price": 401.1,
+      "changePct": -1.61,
+      "changeAbs": -6.55,
+      "history": [
+        425.95,
+        412.85,
+        402.7,
+        407.65,
+        401.1
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (TMCV.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Tata Motors to invest Rs40bn in new Sanand vehicle plant",
+          "url": "https://www.just-auto.com/news/tata-motors-sanand-plant-investment/"
+        },
+        {
+          "title": "BYD challenges JLR Defender design rights in UK court",
+          "url": "https://www.just-auto.com/news/byd-challenges-jlr-defender-design-rights/"
+        }
+      ]
+    },
+    {
+      "ticker": "BAJFINANCE",
+      "exchange": "NSE",
+      "name": "Bajaj Finance Ltd",
+      "category": "india_stock",
+      "sector": "NBFC / Financials",
+      "currency": "₹",
+      "price": 1075.0,
+      "changePct": -1.1,
+      "changeAbs": -12.0,
+      "history": [
+        1088.0,
+        1085.0,
+        1067.7,
+        1087.0,
+        1075.0
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (BAJFINANCE.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "India’s Bajaj Finance plans Rs4bn outlay for consumer payments – report",
+          "url": "https://www.electronicpaymentsinternational.com/news/indias-bajaj-finance-plans-rs4bn-outlay-for-consumer-payments-report/"
+        },
+        {
+          "title": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
+          "url": "https://finance.yahoo.com/technology/ai/articles/india-humyn-labs-raises-47m-113000683.html"
+        }
+      ]
+    },
+    {
+      "ticker": "ITC",
+      "exchange": "NSE",
+      "name": "ITC Ltd",
+      "category": "india_stock",
+      "sector": "FMCG / Consumer",
+      "currency": "₹",
+      "price": 296.5,
+      "changePct": -2.44,
+      "changeAbs": -7.4,
+      "history": [
+        305.0,
+        301.0,
+        301.9,
+        303.9,
+        296.5
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (ITC.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Latest close: ₹296.50",
+          "url": null
+        }
+      ]
+    },
+    {
+      "ticker": "TITAN",
+      "exchange": "NSE",
+      "name": "Titan Company Ltd",
+      "category": "india_stock",
+      "sector": "Consumer / Jewellery",
+      "currency": "₹",
+      "price": 4776.0,
+      "changePct": -1.42,
+      "changeAbs": -69.0,
+      "history": [
+        4662.6,
+        4742.0,
+        4800.0,
+        4845.0,
+        4776.0
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (TITAN.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Titan Co Ltd (BOM:500114) (Q2 2027) Earnings Call Highlights: Duty Gains and Studded Jewelry ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/titan-co-ltd-bom-500114-011803601.html"
+        },
+        {
+          "title": "Titan Co Ltd (BOM:500114) (Q1 FY27) Earnings Call Highlights: Strong Growth Amidst Customs Duty ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/titan-co-ltd-bom-500114-210242343.html"
+        }
+      ]
+    },
+    {
+      "ticker": "TCS",
+      "exchange": "NSE",
+      "name": "Tata Consultancy Services Ltd",
+      "category": "india_stock",
+      "sector": "IT Services",
+      "currency": "₹",
+      "price": 2474.9,
+      "changePct": -1.0,
+      "changeAbs": -25.1,
+      "history": [
+        2540.0,
+        2513.7,
+        2533.0,
+        2500.0,
+        2474.9
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (TCS.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "3 Indian IT Stocks Holding Up Better Against New US Tariffs",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-stocks-holding-better-200941746.html"
+        },
+        {
+          "title": "Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack",
+          "url": "https://finance.yahoo.com/technology/ai/articles/indian-stocks-gaining-attention-ai-020656534.html"
+        }
+      ]
+    },
+    {
+      "ticker": "INFY",
+      "exchange": "NSE",
+      "name": "Infosys Ltd",
+      "category": "india_stock",
+      "sector": "IT Services",
+      "currency": "₹",
+      "price": 1083.5,
+      "changePct": -2.03,
+      "changeAbs": -22.5,
+      "history": [
+        1098.9,
+        1115.0,
+        1118.1,
+        1106.0,
+        1083.5
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (INFY.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "3 Indian IT Stocks Holding Up Better Against New US Tariffs",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-stocks-holding-better-200941746.html"
+        },
+        {
+          "title": "Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack",
+          "url": "https://finance.yahoo.com/technology/ai/articles/indian-stocks-gaining-attention-ai-020656534.html"
+        }
+      ]
+    },
+    {
+      "ticker": "WIPRO",
+      "exchange": "NSE",
+      "name": "Wipro Ltd",
+      "category": "india_stock",
+      "sector": "IT Services",
+      "currency": "₹",
+      "price": 182.13,
+      "changePct": -2.64,
+      "changeAbs": -4.93,
+      "history": [
+        186.8,
+        189.6,
+        189.35,
+        187.06,
+        182.13
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (WIPRO.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154246654.html"
+        },
+        {
+          "title": "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154038395.html"
+        }
+      ]
+    },
+    {
+      "ticker": "CDSL",
+      "exchange": "NSE",
+      "name": "Central Depository Services",
+      "category": "india_stock",
+      "sector": "Market Infrastructure",
+      "currency": "₹",
+      "price": 1368.0,
+      "changePct": -0.86,
+      "changeAbs": -11.9,
+      "history": [
+        1416.3,
+        1403.6,
+        1383.2,
+        1379.9,
+        1368.0
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (CDSL.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Central Depository Services (India) Ltd (NSE:CDSL) (Q2 2027) Earnings Call Highlights: Strong ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/central-depository-services-india-ltd-091845544.html"
+        },
+        {
+          "title": "Caught Out By CDSL's Slide? What Investors Overlooked",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/caught-cdsls-slide-investors-overlooked-141045965.html"
+        }
+      ]
+    },
+    {
+      "ticker": "CAMS",
+      "exchange": "NSE",
+      "name": "Computer Age Management Services",
+      "category": "india_stock",
+      "sector": "Financial Services",
+      "currency": "₹",
+      "price": 720.5,
+      "changePct": -1.75,
+      "changeAbs": -12.85,
+      "history": [
+        745.9,
+        743.75,
+        720.3,
+        733.35,
+        720.5
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (CAMS.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Computer Age Management Services Ltd (BOM:543232) (Q2 2027) Earnings Call Highlights: Revenue ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/computer-age-management-services-ltd-010400059.html"
+        },
+        {
+          "title": "Computer Age Management Services Ltd (BOM:543232) (Q1 2027) Earnings Call Highlights: Record ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/computer-age-management-services-ltd-010225175.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NATCOPHARM",
+      "exchange": "NSE",
+      "name": "Natco Pharma Ltd",
+      "category": "india_stock",
+      "sector": "Pharmaceuticals",
+      "currency": "₹",
+      "price": 863.25,
+      "changePct": 0.25,
+      "changeAbs": 2.15,
+      "history": [
+        881.65,
+        853.75,
+        841.25,
+        861.1,
+        863.25
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (NATCOPHARM.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Natco Pharma Ltd (BOM:524816) (Q1 2027) Earnings Call Highlights: Strategic Investments and ...",
+          "url": "https://finance.yahoo.com/healthcare/articles/natco-pharma-ltd-bom-524816-230232179.html"
+        },
+        {
+          "title": "Natco Pharma Ltd (BOM:524816) Q4 2026 Earnings Call Highlights: Navigating Revenue Declines and ...",
+          "url": "https://finance.yahoo.com/sectors/healthcare/articles/natco-pharma-ltd-bom-524816-190024528.html"
+        }
+      ]
+    },
+    {
+      "ticker": "IDFCFIRSTB",
+      "exchange": "NSE",
+      "name": "IDFC First Bank Ltd",
+      "category": "india_stock",
+      "sector": "Private Banking",
+      "currency": "₹",
+      "price": 80.13,
+      "changePct": -1.07,
+      "changeAbs": -0.87,
+      "history": [
+        81.47,
+        80.25,
+        81.0,
+        81.0,
+        80.13
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (IDFCFIRSTB.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Indian bank stocks show widest exchange price gap in decades",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/indian-bank-stocks-show-widest-023153299.html"
+        },
+        {
+          "title": "Four Indian private lenders eye dollar debt before RBI swap window deadline, bankers say",
+          "url": "https://sg.finance.yahoo.com/news/four-indian-private-lenders-eye-131134816.html"
+        }
+      ]
+    },
+    {
+      "ticker": "SOUTHBANK",
+      "exchange": "NSE",
+      "name": "South Indian Bank Ltd",
+      "category": "india_stock",
+      "sector": "Private Banking",
+      "currency": "₹",
+      "price": 46.94,
+      "changePct": 0.15,
+      "changeAbs": 0.07,
+      "history": [
+        54.84,
+        50.94,
+        47.76,
+        46.87,
+        46.94
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (SOUTHBANK.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "What South Indian Bank Shareholders Got Right",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/south-indian-bank-shareholders-got-071209917.html"
+        },
+        {
+          "title": "CORPWATCH: India clears SBI Mutual Fund for near-10% South Indian Bank stake",
+          "url": "http://www.intellinews.com/corpwatch-india-clears-sbi-mutual-fund-for-near-10-south-indian-bank-stake-488374/"
+        }
+      ]
+    },
+    {
+      "ticker": "TATASTEEL",
+      "exchange": "NSE",
+      "name": "Tata Steel Ltd",
+      "category": "india_stock",
+      "sector": "Metals & Mining",
+      "currency": "₹",
+      "price": 158.41,
+      "changePct": -0.57,
+      "changeAbs": -0.91,
+      "history": [
+        163.04,
+        160.91,
+        159.6,
+        159.32,
+        158.41
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (TATASTEEL.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Tata Steel to acquire 26.4% in APL Apollo Tubes for $1.67 billion",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tata-steel-acquire-26-4-034343350.html"
+        },
+        {
+          "title": "Tata Steel Ltd (STU:HWHG) (Q2 2027) Earnings Call Highlights: Record India Performance and ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tata-steel-ltd-stu-hwhg-070527589.html"
+        }
+      ]
+    },
+    {
+      "ticker": "SUZLON",
+      "exchange": "NSE",
+      "name": "Suzlon Energy Ltd",
+      "category": "india_stock",
+      "sector": "Renewable Energy",
+      "currency": "₹",
+      "price": 31.0,
+      "changePct": -0.96,
+      "changeAbs": -0.3,
+      "history": [
+        33.46,
+        31.98,
+        31.02,
+        31.3,
+        31.0
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (SUZLON.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Suzlon begins development of 1GW blade plant in Tamil Nadu",
+          "url": "https://www.power-technology.com/news/suzlon-development-1gw-blade-plant-tamil-nadu/"
+        },
+        {
+          "title": "What Investors Overlooked Before Ambuja Cements Slid",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-overlooked-ambuja-cements-slid-091209417.html"
+        }
+      ]
+    },
+    {
+      "ticker": "BANKBEES",
+      "exchange": "NSE",
+      "name": "Nippon India ETF Bank BeES",
+      "category": "etf",
+      "sector": "Banking ETF",
+      "currency": "₹",
+      "price": NaN,
+      "changePct": NaN,
+      "changeAbs": NaN,
+      "history": [
+        654.95,
+        657.52,
+        650.04,
+        651.33,
+        NaN
+      ],
+      "dates": [
+        "Dec 16",
+        "Dec 17",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (BANKBEES.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Latest close: ₹nan",
+          "url": null
+        }
+      ]
+    },
+    {
+      "ticker": "NIFTYBEES",
+      "exchange": "NSE",
+      "name": "Nippon India ETF Nifty 50 BeES",
+      "category": "etf",
+      "sector": "Broad Market ETF",
+      "currency": "₹",
+      "price": NaN,
+      "changePct": NaN,
+      "changeAbs": NaN,
+      "history": [
+        293.26,
+        292.62,
+        290.45,
+        290.38,
+        NaN
+      ],
+      "dates": [
+        "Dec 16",
+        "Dec 17",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (NIFTYBEES.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Latest close: ₹nan",
+          "url": null
+        }
+      ]
+    },
+    {
+      "ticker": "ITBEES",
+      "exchange": "NSE",
+      "name": "Nippon India Nifty IT ETF",
+      "category": "etf",
+      "sector": "IT Sector ETF",
+      "currency": "₹",
+      "price": NaN,
+      "changePct": NaN,
+      "changeAbs": NaN,
+      "history": [
+        36.65,
+        36.07,
+        36.29,
+        35.94,
+        NaN
+      ],
+      "dates": [
+        "Dec 16",
+        "Dec 17",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (ITBEES.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Latest close: ₹nan",
+          "url": null
+        }
+      ]
+    },
+    {
+      "ticker": "GOLDBEES",
+      "exchange": "NSE",
+      "name": "Nippon India ETF Gold BeES",
+      "category": "etf",
+      "sector": "Gold Commodity ETF",
+      "currency": "₹",
+      "price": NaN,
+      "changePct": NaN,
+      "changeAbs": NaN,
+      "history": [
+        102.36,
+        103.04,
+        101.27,
+        101.66,
+        NaN
+      ],
+      "dates": [
+        "Dec 16",
+        "Dec 17",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (GOLDBEES.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Latest close: ₹nan",
+          "url": null
+        }
+      ]
+    },
+    {
+      "ticker": "NETFPHARMA",
+      "exchange": "NSE",
+      "name": "Nippon India Nifty Pharma ETF",
+      "category": "etf",
+      "sector": "Pharma ETF",
+      "currency": "₹",
+      "price": 32.42,
+      "changePct": -0.22,
+      "changeAbs": -0.07,
+      "history": [
+        32.64,
+        32.07,
+        32.32,
+        32.49,
+        32.42
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (PHARMABEES.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Latest close: ₹32.42",
+          "url": null
+        }
+      ]
+    },
+    {
+      "ticker": "METAL",
+      "exchange": "NSE",
+      "name": "Mirae Asset Nifty Metal ETF",
+      "category": "etf",
+      "sector": "Metals ETF",
+      "currency": "₹",
+      "price": NaN,
+      "changePct": NaN,
+      "changeAbs": NaN,
+      "history": [
+        11.76,
+        11.74,
+        11.54,
+        11.52,
+        NaN
+      ],
+      "dates": [
+        "Dec 16",
+        "Dec 17",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (METAL.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Latest close: ₹nan",
+          "url": null
+        }
+      ]
+    },
+    {
+      "ticker": "QQQ",
+      "exchange": "NASDAQ",
+      "name": "Invesco QQQ Trust",
+      "category": "global",
+      "sector": "US Tech ETF",
+      "currency": "$",
+      "price": 680.84,
+      "changePct": 0.53,
+      "changeAbs": 3.58,
+      "history": [
+        676.72,
+        677.99,
+        669.19,
+        677.26,
+        680.84
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (QQQ)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
+          "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html"
+        },
+        {
+          "title": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
+          "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24"
+        }
+      ]
+    },
+    {
+      "ticker": "VOO",
+      "exchange": "NYSEARCA",
+      "name": "Vanguard S&P 500 ETF",
+      "category": "global",
+      "sector": "US Broad Market ETF",
+      "currency": "$",
+      "price": 680.68,
+      "changePct": 0.78,
+      "changeAbs": 5.29,
+      "history": [
+        668.66,
+        672.5,
+        669.94,
+        675.39,
+        680.68
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (VOO)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
+          "url": "https://www.fool.com/investing/2026/12/24/warren-buffett-wanted-90-of-his-wifes-inheritance-in-an-s-and-p-500-index-fund-heres-why/"
+        },
+        {
+          "title": "The Man Behind the 4% Rule Moved 70% of His Own Money to Cash in 2022. The S&P 500 Has Nearly Doubled Since",
+          "url": "https://247wallst.com/personal-finance/2026/12/24/the-man-behind-the-4-rule-moved-70-of-his-own-money-to-cash-in-2022-the-sp-500-has-nearly-doubled-since/"
+        }
+      ]
+    },
+    {
+      "ticker": "AIR",
+      "exchange": "EPA",
+      "name": "Airbus SE",
+      "category": "global",
+      "sector": "Aerospace & Defense",
+      "currency": "€",
+      "price": 210.2,
+      "changePct": -0.07,
+      "changeAbs": -0.15,
+      "history": [
+        199.48,
+        207.25,
+        207.4,
+        210.35,
+        210.2
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (AIR.PA)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Airbus (ENXTPA:AIR) Has The Market Looking Closer, But What Is Behind It?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/airbus-enxtpa-air-market-looking-031012885.html"
+        },
+        {
+          "title": "How JetBlue’s $3.8B Bet on Spirit Airlines Backfired",
+          "url": "https://finance.yahoo.com/video/jetblue-3-6b-bet-spirit-170000784.html"
+        }
+      ]
+    },
+    {
+      "ticker": "JPL",
+      "exchange": "NSE/BSE",
+      "name": "Jio Platforms Ltd",
+      "category": "india_stock",
+      "sector": "Telecom & Digital",
+      "currency": "₹",
+      "price": 1361.9,
+      "changePct": 0.1,
+      "changeAbs": 1.4,
+      "history": [
+        1385.7,
+        1373.0,
+        1368.8,
+        1360.5,
+        1361.9
+      ],
+      "dates": [
+        "Dec 18",
+        "Dec 21",
+        "Dec 22",
+        "Dec 23",
+        "Dec 24"
+      ],
+      "source": "Yahoo Finance (JPL.NS)",
+      "fundamentals": null,
+      "shares": null,
+      "headlines": [
+        {
+          "title": "Figma vs. Fastly: Which Cloud Platform Has the Better Revenue Trend?",
+          "url": "https://www.fool.com/coverage/charts/2026/12/21/figma-vs-fastly-which-cloud-platform-has-the-better-revenue-trend/"
+        },
+        {
+          "title": "Dear Accenture Stock Fans, Mark Your Calendars for December 17",
+          "url": "https://www.barchart.com/story/news/9194877/dear-accenture-stock-fans-mark-your-calendars-for-december-17"
+        }
+      ]
+    }
+  ]
+}
