@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 21:00 UTC",
+  "updatedAt": "2026-12-29 04:20 UTC",
   "holdings": [
     {
       "ticker": "TMPV",
@@ -8,22 +8,22 @@
       "category": "india_stock",
       "sector": "Auto (PV)",
       "currency": "₹",
-      "price": 249.75,
-      "changePct": -1.28,
-      "changeAbs": -3.25,
+      "price": 250.25,
+      "changePct": 0.26,
+      "changeAbs": 0.65,
       "history": [
-        257.1,
-        251.15,
         250.65,
         253.0,
-        249.75
+        249.75,
+        249.6,
+        250.25
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (TMPV.NS)",
       "fundamentals": null,
@@ -46,22 +46,22 @@
       "category": "india_stock",
       "sector": "Auto (CV)",
       "currency": "₹",
-      "price": 401.1,
-      "changePct": -1.61,
-      "changeAbs": -6.55,
+      "price": 397.2,
+      "changePct": 0.57,
+      "changeAbs": 2.25,
       "history": [
-        425.95,
-        412.85,
         402.7,
         407.65,
-        401.1
+        401.1,
+        394.95,
+        397.2
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (TMCV.NS)",
       "fundamentals": null,
@@ -84,22 +84,22 @@
       "category": "india_stock",
       "sector": "NBFC / Financials",
       "currency": "₹",
-      "price": 1075.0,
-      "changePct": -1.1,
-      "changeAbs": -12.0,
+      "price": 1089.2,
+      "changePct": 1.32,
+      "changeAbs": 14.2,
       "history": [
-        1088.0,
         1085.0,
         1067.7,
         1087.0,
-        1075.0
+        1075.0,
+        1089.2
       ],
       "dates": [
-        "Dec 18",
         "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (BAJFINANCE.NS)",
       "fundamentals": null,
@@ -122,29 +122,29 @@
       "category": "india_stock",
       "sector": "FMCG / Consumer",
       "currency": "₹",
-      "price": 296.5,
-      "changePct": -2.44,
-      "changeAbs": -7.4,
+      "price": 298.45,
+      "changePct": 0.42,
+      "changeAbs": 1.25,
       "history": [
-        305.0,
-        301.0,
         301.9,
         303.9,
-        296.5
+        296.5,
+        297.2,
+        298.45
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (ITC.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹296.50",
+          "title": "Latest close: ₹298.45",
           "url": null
         }
       ]
@@ -156,22 +156,22 @@
       "category": "india_stock",
       "sector": "Consumer / Jewellery",
       "currency": "₹",
-      "price": 4776.0,
-      "changePct": -1.42,
-      "changeAbs": -69.0,
+      "price": 4779.2,
+      "changePct": 0.07,
+      "changeAbs": 3.2,
       "history": [
-        4662.6,
         4742.0,
         4800.0,
         4845.0,
-        4776.0
+        4776.0,
+        4779.2
       ],
       "dates": [
-        "Dec 18",
         "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (TITAN.NS)",
       "fundamentals": null,
@@ -194,22 +194,22 @@
       "category": "india_stock",
       "sector": "IT Services",
       "currency": "₹",
-      "price": 2474.9,
-      "changePct": -1.0,
-      "changeAbs": -25.1,
+      "price": 2490.0,
+      "changePct": -0.1,
+      "changeAbs": -2.4,
       "history": [
-        2540.0,
-        2513.7,
         2533.0,
         2500.0,
-        2474.9
+        2474.9,
+        2492.4,
+        2490.0
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (TCS.NS)",
       "fundamentals": null,
@@ -232,22 +232,22 @@
       "category": "india_stock",
       "sector": "IT Services",
       "currency": "₹",
-      "price": 1083.5,
-      "changePct": -2.03,
-      "changeAbs": -22.5,
+      "price": 1086.5,
+      "changePct": -0.62,
+      "changeAbs": -6.8,
       "history": [
-        1098.9,
-        1115.0,
         1118.1,
         1106.0,
-        1083.5
+        1083.5,
+        1093.3,
+        1086.5
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (INFY.NS)",
       "fundamentals": null,
@@ -270,22 +270,22 @@
       "category": "india_stock",
       "sector": "IT Services",
       "currency": "₹",
-      "price": 182.13,
-      "changePct": -2.64,
-      "changeAbs": -4.93,
+      "price": 182.29,
+      "changePct": -0.52,
+      "changeAbs": -0.95,
       "history": [
-        186.8,
-        189.6,
         189.35,
         187.06,
-        182.13
+        182.13,
+        183.24,
+        182.29
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (WIPRO.NS)",
       "fundamentals": null,
@@ -308,22 +308,22 @@
       "category": "india_stock",
       "sector": "Market Infrastructure",
       "currency": "₹",
-      "price": 1368.0,
-      "changePct": -0.86,
-      "changeAbs": -11.9,
+      "price": 1344.0,
+      "changePct": 0.46,
+      "changeAbs": 6.2,
       "history": [
-        1416.3,
-        1403.6,
         1383.2,
         1379.9,
-        1368.0
+        1368.0,
+        1337.8,
+        1344.0
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (CDSL.NS)",
       "fundamentals": null,
@@ -346,22 +346,22 @@
       "category": "india_stock",
       "sector": "Financial Services",
       "currency": "₹",
-      "price": 720.5,
-      "changePct": -1.75,
-      "changeAbs": -12.85,
+      "price": 702.5,
+      "changePct": -0.99,
+      "changeAbs": -7.05,
       "history": [
-        745.9,
-        743.75,
         720.3,
         733.35,
-        720.5
+        720.5,
+        709.55,
+        702.5
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (CAMS.NS)",
       "fundamentals": null,
@@ -384,22 +384,22 @@
       "category": "india_stock",
       "sector": "Pharmaceuticals",
       "currency": "₹",
-      "price": 863.25,
-      "changePct": 0.25,
-      "changeAbs": 2.15,
+      "price": 862.05,
+      "changePct": -0.4,
+      "changeAbs": -3.5,
       "history": [
-        881.65,
-        853.75,
         841.25,
         861.1,
-        863.25
+        863.25,
+        865.55,
+        862.05
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (NATCOPHARM.NS)",
       "fundamentals": null,
@@ -422,22 +422,22 @@
       "category": "india_stock",
       "sector": "Private Banking",
       "currency": "₹",
-      "price": 80.13,
-      "changePct": -1.07,
-      "changeAbs": -0.87,
+      "price": 80.83,
+      "changePct": -0.17,
+      "changeAbs": -0.14,
       "history": [
-        81.47,
-        80.25,
         81.0,
         81.0,
-        80.13
+        80.13,
+        80.97,
+        80.83
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (IDFCFIRSTB.NS)",
       "fundamentals": null,
@@ -460,22 +460,22 @@
       "category": "india_stock",
       "sector": "Private Banking",
       "currency": "₹",
-      "price": 46.94,
-      "changePct": 0.15,
-      "changeAbs": 0.07,
+      "price": 47.75,
+      "changePct": 1.57,
+      "changeAbs": 0.74,
       "history": [
-        54.84,
-        50.94,
         47.76,
         46.87,
-        46.94
+        46.94,
+        47.01,
+        47.75
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (SOUTHBANK.NS)",
       "fundamentals": null,
@@ -498,22 +498,22 @@
       "category": "india_stock",
       "sector": "Metals & Mining",
       "currency": "₹",
-      "price": 158.41,
-      "changePct": -0.57,
-      "changeAbs": -0.91,
+      "price": 158.8,
+      "changePct": 0.15,
+      "changeAbs": 0.24,
       "history": [
-        163.04,
-        160.91,
         159.6,
         159.32,
-        158.41
+        158.41,
+        158.56,
+        158.8
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (TATASTEEL.NS)",
       "fundamentals": null,
@@ -536,22 +536,22 @@
       "category": "india_stock",
       "sector": "Renewable Energy",
       "currency": "₹",
-      "price": 31.0,
-      "changePct": -0.96,
-      "changeAbs": -0.3,
+      "price": 31.76,
+      "changePct": -1.37,
+      "changeAbs": -0.44,
       "history": [
-        33.46,
-        31.98,
         31.02,
         31.3,
-        31.0
+        31.0,
+        32.2,
+        31.76
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (SUZLON.NS)",
       "fundamentals": null,
@@ -574,29 +574,29 @@
       "category": "etf",
       "sector": "Banking ETF",
       "currency": "₹",
-      "price": 655.55,
-      "changePct": 0.57,
-      "changeAbs": 3.73,
+      "price": 657.1,
+      "changePct": 0.81,
+      "changeAbs": 5.28,
       "history": [
         651.89,
         650.04,
         651.33,
         651.82,
-        655.55
+        657.1
       ],
       "dates": [
         "Dec 21",
         "Dec 22",
         "Dec 23",
         "Dec 24",
-        "Dec 28"
+        "Dec 29"
       ],
       "source": "Yahoo Finance (BANKBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹655.55",
+          "title": "Latest close: ₹657.10",
           "url": null
         }
       ]
@@ -608,29 +608,29 @@
       "category": "etf",
       "sector": "Broad Market ETF",
       "currency": "₹",
-      "price": 288.94,
-      "changePct": 0.14,
-      "changeAbs": 0.41,
+      "price": 289.65,
+      "changePct": 0.39,
+      "changeAbs": 1.12,
       "history": [
         291.73,
         290.45,
         290.38,
         288.53,
-        288.94
+        289.65
       ],
       "dates": [
         "Dec 21",
         "Dec 22",
         "Dec 23",
         "Dec 24",
-        "Dec 28"
+        "Dec 29"
       ],
       "source": "Yahoo Finance (NIFTYBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹288.94",
+          "title": "Latest close: ₹289.65",
           "url": null
         }
       ]
@@ -642,29 +642,29 @@
       "category": "etf",
       "sector": "IT Sector ETF",
       "currency": "₹",
-      "price": 35.36,
-      "changePct": 0.6,
-      "changeAbs": 0.21,
+      "price": 35.4,
+      "changePct": 0.71,
+      "changeAbs": 0.25,
       "history": [
         36.4,
         36.29,
         35.94,
         35.15,
-        35.36
+        35.4
       ],
       "dates": [
         "Dec 21",
         "Dec 22",
         "Dec 23",
         "Dec 24",
-        "Dec 28"
+        "Dec 29"
       ],
       "source": "Yahoo Finance (ITBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹35.36",
+          "title": "Latest close: ₹35.40",
           "url": null
         }
       ]
@@ -676,29 +676,29 @@
       "category": "etf",
       "sector": "Gold Commodity ETF",
       "currency": "₹",
-      "price": 102.11,
-      "changePct": -0.68,
-      "changeAbs": -0.7,
+      "price": 102.6,
+      "changePct": -0.2,
+      "changeAbs": -0.21,
       "history": [
         102.4,
         101.27,
         101.66,
         102.81,
-        102.11
+        102.6
       ],
       "dates": [
         "Dec 21",
         "Dec 22",
         "Dec 23",
         "Dec 24",
-        "Dec 28"
+        "Dec 29"
       ],
       "source": "Yahoo Finance (GOLDBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹102.11",
+          "title": "Latest close: ₹102.60",
           "url": null
         }
       ]
@@ -710,29 +710,29 @@
       "category": "etf",
       "sector": "Pharma ETF",
       "currency": "₹",
-      "price": 32.38,
-      "changePct": -0.12,
-      "changeAbs": -0.04,
+      "price": 32.56,
+      "changePct": 0.56,
+      "changeAbs": 0.18,
       "history": [
-        32.07,
         32.32,
         32.49,
         32.42,
-        32.38
+        32.38,
+        32.56
       ],
       "dates": [
-        "Dec 21",
         "Dec 22",
         "Dec 23",
         "Dec 24",
-        "Dec 28"
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (PHARMABEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹32.38",
+          "title": "Latest close: ₹32.56",
           "url": null
         }
       ]
@@ -744,29 +744,29 @@
       "category": "etf",
       "sector": "Metals ETF",
       "currency": "₹",
-      "price": 11.49,
-      "changePct": -0.43,
-      "changeAbs": -0.05,
+      "price": 11.53,
+      "changePct": -0.09,
+      "changeAbs": -0.01,
       "history": [
         11.6,
         11.54,
         11.52,
         11.54,
-        11.49
+        11.53
       ],
       "dates": [
         "Dec 21",
         "Dec 22",
         "Dec 23",
         "Dec 24",
-        "Dec 28"
+        "Dec 29"
       ],
       "source": "Yahoo Finance (METAL.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹11.49",
+          "title": "Latest close: ₹11.53",
           "url": null
         }
       ]
@@ -778,15 +778,15 @@
       "category": "global",
       "sector": "US Tech ETF",
       "currency": "$",
-      "price": 678.8,
-      "changePct": -0.3,
-      "changeAbs": -2.04,
+      "price": 678.67,
+      "changePct": -0.32,
+      "changeAbs": -2.17,
       "history": [
         677.99,
         669.19,
         677.26,
         680.84,
-        678.8
+        678.67
       ],
       "dates": [
         "Dec 21",
@@ -800,12 +800,12 @@
       "shares": null,
       "headlines": [
         {
-          "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
-          "url": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/"
+          "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
+          "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS"
         },
         {
-          "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
-          "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181017020.html"
+          "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
+          "url": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/"
         }
       ]
     },
@@ -816,15 +816,15 @@
       "category": "global",
       "sector": "US Broad Market ETF",
       "currency": "$",
-      "price": 679.28,
+      "price": 679.22,
       "changePct": -0.21,
-      "changeAbs": -1.4,
+      "changeAbs": -1.46,
       "history": [
         672.5,
         669.94,
         675.39,
         680.68,
-        679.28
+        679.22
       ],
       "dates": [
         "Dec 21",
@@ -838,12 +838,12 @@
       "shares": null,
       "headlines": [
         {
-          "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
-          "url": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/"
+          "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
+          "url": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/"
         },
         {
-          "title": "First Solar Earns a 58% Gross Margin and Trades Like a Dying Stock",
-          "url": "https://247wallst.com/investing/2026/12/28/first-solar-earns-a-58-gross-margin-and-trades-like-a-dying-stock/"
+          "title": "Is It Too Late to Buy VOO? History Has Good and Bad News for Investors.",
+          "url": "https://www.fool.com/investing/2026/12/28/is-it-too-late-to-buy-voo-history-has-good-and-bad-news-for-investors/"
         }
       ]
     },
@@ -854,22 +854,22 @@
       "category": "global",
       "sector": "Aerospace & Defense",
       "currency": "€",
-      "price": 209.4,
-      "changePct": -0.38,
-      "changeAbs": -0.8,
+      "price": 210.2,
+      "changePct": -0.07,
+      "changeAbs": -0.15,
       "history": [
+        199.48,
         207.25,
         207.4,
         210.35,
-        210.2,
-        209.4
+        210.2
       ],
       "dates": [
+        "Dec 18",
         "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24",
-        "Dec 28"
+        "Dec 24"
       ],
       "source": "Yahoo Finance (AIR.PA)",
       "fundamentals": null,
@@ -877,7 +877,7 @@
       "headlines": [
         {
           "title": "Why a Plane's Engines Can Be Worth More Than the Plane Itself",
-          "url": "https://thehustle.videonest.co/videos/2723984/why-a-plane-s-engines-can-be-worth-more-than-the-p-ZB2E04f_Fd"
+          "url": "https://finance.yahoo.com/video/why-planes-engines-worth-more-193420324.html"
         },
         {
           "title": "Why a Plane's Engines Can Be Worth More Than the Plane Itself",
@@ -892,22 +892,22 @@
       "category": "india_stock",
       "sector": "Telecom & Digital",
       "currency": "₹",
-      "price": 1361.9,
-      "changePct": 0.1,
-      "changeAbs": 1.4,
+      "price": 1371.0,
+      "changePct": -0.35,
+      "changeAbs": -4.8,
       "history": [
-        1385.7,
-        1373.0,
         1368.8,
         1360.5,
-        1361.9
+        1361.9,
+        1375.8,
+        1371.0
       ],
       "dates": [
-        "Dec 18",
-        "Dec 21",
         "Dec 22",
         "Dec 23",
-        "Dec 24"
+        "Dec 24",
+        "Dec 28",
+        "Dec 29"
       ],
       "source": "Yahoo Finance (JPL.NS)",
       "fundamentals": null,
