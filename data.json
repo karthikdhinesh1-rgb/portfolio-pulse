@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 18:01 UTC",
+  "updatedAt": "2027-01-01 03:00 UTC",
   "holdings": [
     {
       "ticker": "TMPV",
@@ -448,8 +448,8 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/indian-bank-stocks-show-widest-023153299.html"
         },
         {
-          "title": "IDFC First Bank Ltd (BOM:539437) Q1 2027 Earnings Call Highlights: Record Profit and Robust ...",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/idfc-first-bank-ltd-bom-010027517.html"
+          "title": "Four Indian private lenders eye dollar debt before RBI swap window deadline, bankers say",
+          "url": "https://sg.finance.yahoo.com/news/four-indian-private-lenders-eye-131134816.html"
         }
       ]
     },
@@ -574,29 +574,29 @@
       "category": "etf",
       "sector": "Banking ETF",
       "currency": "₹",
-      "price": 650.86,
-      "changePct": 0.39,
-      "changeAbs": 2.53,
+      "price": 648.33,
+      "changePct": -0.14,
+      "changeAbs": -0.91,
       "history": [
+        651.33,
         651.82,
         655.55,
         649.24,
-        648.33,
-        650.86
+        648.33
       ],
       "dates": [
+        "Dec 23",
         "Dec 24",
         "Dec 28",
         "Dec 29",
-        "Dec 30",
-        "Dec 31"
+        "Dec 30"
       ],
       "source": "Yahoo Finance (BANKBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹650.86",
+          "title": "Latest close: ₹648.33",
           "url": null
         }
       ]
@@ -608,29 +608,29 @@
       "category": "etf",
       "sector": "Broad Market ETF",
       "currency": "₹",
-      "price": 288.06,
-      "changePct": 0.72,
-      "changeAbs": 2.07,
+      "price": 285.99,
+      "changePct": -0.47,
+      "changeAbs": -1.35,
       "history": [
+        290.38,
         288.53,
         288.94,
         287.34,
-        285.99,
-        288.06
+        285.99
       ],
       "dates": [
+        "Dec 23",
         "Dec 24",
         "Dec 28",
         "Dec 29",
-        "Dec 30",
-        "Dec 31"
+        "Dec 30"
       ],
       "source": "Yahoo Finance (NIFTYBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹288.06",
+          "title": "Latest close: ₹285.99",
           "url": null
         }
       ]
@@ -642,29 +642,29 @@
       "category": "etf",
       "sector": "IT Sector ETF",
       "currency": "₹",
-      "price": 35.66,
-      "changePct": 0.17,
-      "changeAbs": 0.06,
+      "price": 35.6,
+      "changePct": 1.34,
+      "changeAbs": 0.47,
       "history": [
+        35.94,
         35.15,
         35.36,
         35.13,
-        35.6,
-        35.66
+        35.6
       ],
       "dates": [
+        "Dec 23",
         "Dec 24",
         "Dec 28",
         "Dec 29",
-        "Dec 30",
-        "Dec 31"
+        "Dec 30"
       ],
       "source": "Yahoo Finance (ITBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹35.66",
+          "title": "Latest close: ₹35.60",
           "url": null
         }
       ]
@@ -676,29 +676,29 @@
       "category": "etf",
       "sector": "Gold Commodity ETF",
       "currency": "₹",
-      "price": 101.44,
-      "changePct": 0.39,
-      "changeAbs": 0.39,
+      "price": 101.05,
+      "changePct": -1.43,
+      "changeAbs": -1.47,
       "history": [
+        101.66,
         102.81,
         102.11,
         102.52,
-        101.05,
-        101.44
+        101.05
       ],
       "dates": [
+        "Dec 23",
         "Dec 24",
         "Dec 28",
         "Dec 29",
-        "Dec 30",
-        "Dec 31"
+        "Dec 30"
       ],
       "source": "Yahoo Finance (GOLDBEES.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹101.44",
+          "title": "Latest close: ₹101.05",
           "url": null
         }
       ]
@@ -744,29 +744,29 @@
       "category": "etf",
       "sector": "Metals ETF",
       "currency": "₹",
-      "price": 11.4,
-      "changePct": 2.24,
-      "changeAbs": 0.25,
+      "price": 11.15,
+      "changePct": -2.19,
+      "changeAbs": -0.25,
       "history": [
+        11.52,
         11.54,
         11.49,
         11.4,
-        11.15,
-        11.4
+        11.15
       ],
       "dates": [
+        "Dec 23",
         "Dec 24",
         "Dec 28",
         "Dec 29",
-        "Dec 30",
-        "Dec 31"
+        "Dec 30"
       ],
       "source": "Yahoo Finance (METAL.NS)",
       "fundamentals": null,
       "shares": null,
       "headlines": [
         {
-          "title": "Latest close: ₹11.40",
+          "title": "Latest close: ₹11.15",
           "url": null
         }
       ]
@@ -778,15 +778,15 @@
       "category": "global",
       "sector": "US Tech ETF",
       "currency": "$",
-      "price": 658.62,
-      "changePct": -1.64,
-      "changeAbs": -11.01,
+      "price": 662.52,
+      "changePct": -1.06,
+      "changeAbs": -7.11,
       "history": [
         680.84,
         678.67,
         674.72,
         669.63,
-        658.62
+        662.52
       ],
       "dates": [
         "Dec 24",
@@ -800,12 +800,12 @@
       "shares": null,
       "headlines": [
         {
-          "title": "Exchange-Traded Funds Drop as US Equities Fall After Midday",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-drop-us-170159430.html"
+          "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html"
         },
         {
-          "title": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading",
-          "url": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html"
+          "title": "Exchange-Traded Funds Drop as US Equities Fall After Midday",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-drop-us-170159430.html"
         }
       ]
     },
@@ -816,15 +816,15 @@
       "category": "global",
       "sector": "US Broad Market ETF",
       "currency": "$",
-      "price": 662.15,
-      "changePct": -1.3,
-      "changeAbs": -8.71,
+      "price": 665.01,
+      "changePct": -0.87,
+      "changeAbs": -5.85,
       "history": [
         680.68,
         679.22,
         676.87,
         670.86,
-        662.15
+        665.01
       ],
       "dates": [
         "Dec 24",
@@ -838,12 +838,12 @@
       "shares": null,
       "headlines": [
         {
-          "title": "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
-          "url": "https://www.fool.com/investing/2026/12/31/sp-500-isnt-as-passive-as-most-investors-think-what-happens-behind-scenes/"
+          "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+          "url": "https://www.fool.com/investing/2026/12/31/your-s-and-p-500-index-fund-doesn-t-own-spacex-or-anthropic-here-s-my-estimate-of-the-cost-so-far-on-every-usd10-000/"
         },
         {
-          "title": "Retiring Before Medicare? One Extra Dollar Can Cost $25,000",
-          "url": "https://www.trefis.com/stock/voo/articles/640552/retiring-before-medicare-one-extra-dollar-can-cost-25-000/2026-12-31"
+          "title": "My Wife Wants to Put All $800,000 of Our Savings in 10-Year Treasuries and Live on the $40,000 a Year. I Want to Keep Half in Stocks. We’re 67. Is She Too Careful, or Am I Too Greedy?",
+          "url": "https://247wallst.com/personal-finance/2026/12/31/my-wife-wants-to-put-all-800000-of-our-savings-in-10-year-treasuries-and-live-on-the-40000-a-year-i-want-to-keep-half-in-stocks-were-67-is-she-too-careful-or-am-i-too-greedy/"
         }
       ]
     },
@@ -854,22 +854,22 @@
       "category": "global",
       "sector": "Aerospace & Defense",
       "currency": "€",
-      "price": 209.45,
-      "changePct": -0.05,
-      "changeAbs": -0.1,
+      "price": 209.55,
+      "changePct": 0.29,
+      "changeAbs": 0.6,
       "history": [
+        210.35,
         210.2,
         209.4,
         208.95,
-        209.55,
-        209.45
+        209.55
       ],
       "dates": [
+        "Dec 23",
         "Dec 24",
         "Dec 28",
         "Dec 29",
-        "Dec 30",
-        "Dec 31"
+        "Dec 30"
       ],
       "source": "Yahoo Finance (AIR.PA)",
       "fundamentals": null,
